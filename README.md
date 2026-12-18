@@ -98,5 +98,5 @@ Look-Alike, Sound-Alike (LASA) medications—such as **DOBUT**amine vs. **DOP**a
 ---
 
 <p align="center">
-  Built with care for medication safety education by <a href="https://github.com/rafbradey">@rafbradey</a>.
+  Built with care for medication safety education by <a href="https://github.com/rafbradey">@rafbradey</a> &amp; <a href="https://github.com/CrystalCharm">@CrystalCharm</a>.
 </p>
